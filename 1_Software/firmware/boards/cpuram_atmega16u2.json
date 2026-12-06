@@ -1,0 +1,17 @@
+{
+  "build": {
+    "f_cpu": "16000000L",
+    "mcu": "atmega16u2"
+  },
+  "frameworks": [],
+  "name": "USB CPU-RAM (ATmega16U2, LUFA CDC bootloader)",
+  "upload": {
+    "maximum_ram_size": 512,
+    "maximum_size": 12288,
+    "protocol": "avr109",
+    "require_upload_port": true,
+    "speed": 115200
+  },
+  "url": "https://www.microchip.com/en-us/product/ATmega16U2",
+  "vendor": "Lion"
+}

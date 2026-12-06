@@ -1,0 +1,10 @@
+.vs/
+**/bin/
+**/obj/
+**/publish/
+**/.pio/
+**/__pycache__/
+*.user
+*.suo
+/release/*.exe
+/release/firmware+bootloader.hex

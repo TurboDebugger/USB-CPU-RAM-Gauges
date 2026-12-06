@@ -1,0 +1,17 @@
+{
+  "name": "LUFA",
+  "version": "210130.0.0",
+  "description": "LUFA USB stack (Dean Camera), only the AVR8 device-mode core is compiled",
+  "license": "MIT",
+  "frameworks": "*",
+  "platforms": "atmelavr",
+  "build": {
+    "includeDir": ".",
+    "srcDir": ".",
+    "srcFilter": [
+      "-<*>",
+      "+<LUFA/Drivers/USB/Core/*.c>",
+      "+<LUFA/Drivers/USB/Core/AVR8/*.c>"
+    ]
+  }
+}

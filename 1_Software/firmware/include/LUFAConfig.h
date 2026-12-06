@@ -1,0 +1,16 @@
+#ifndef LUFA_CONFIG_H
+#define LUFA_CONFIG_H
+
+#if (ARCH != ARCH_AVR8)
+	#error Unsupported architecture for this LUFA configuration file.
+#endif
+
+#define USE_STATIC_OPTIONS          (USB_DEVICE_OPT_FULLSPEED | USB_OPT_REG_ENABLED | USB_OPT_AUTO_PLL)
+#define USB_DEVICE_ONLY
+#define USE_FLASH_DESCRIPTORS
+#define FIXED_CONTROL_ENDPOINT_SIZE 8
+#define FIXED_NUM_CONFIGURATIONS    1
+#define NO_DEVICE_REMOTE_WAKEUP
+#define NO_DEVICE_SELF_POWER
+
+#endif
